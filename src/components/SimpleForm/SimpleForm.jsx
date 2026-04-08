@@ -9,6 +9,7 @@ const SimpleForm = () => {
   }
   return (
     <div>
+    <h2>Simple Form</h2>
       <form onSubmit={handleSubmit}>
         <input type="text" name='name' placeholder='name'/>
         <br />
